@@ -1,0 +1,19 @@
+{
+    "name": "nickleylandmedia/genphp",
+    "description": "General use php scripts.",
+    "autoload": {
+        "psr-4": {
+            "Nickleylandmedia\\Genphp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "NickLeylandMedia",
+            "email": "nick@nick-leyland.com"
+        }
+    ],
+    "require": {
+        "league/csv": "^9.24.1",
+        "jlevers/selling-partner-api": "^2.2"
+    }
+}

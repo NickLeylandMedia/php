@@ -1,0 +1,378 @@
+type,product_name,product_internal_id,product_sku,product_price,product_is_inventory_tracked,product_quantity,product_weight,product_is_shipping_required,product_variation_option_Color
+product_variation,,709264979,360,1349.99,TRUE,0,0,TRUE,Black/Gray
+product_variation,,709264421,361,899.99,TRUE,0,0,TRUE,Blue/Gray
+product_variation,,709326936,496,1149.00,TRUE,0,0,TRUE,Blue/Black
+product_variation,,709265679,378,649.99,TRUE,0,0,TRUE,Blue/Black
+product_variation,,709264423,367,449.99,TRUE,0,0,TRUE,Yellow/Blue
+product_variation,,577019641,126,1099.00,TRUE,0,0,TRUE,"Andros Green"
+product_variation,,577019641,126,1099.00,TRUE,0,0,TRUE,"Endless Summer Aqua"
+product_variation,,577019641,126,1099.00,TRUE,0,0,TRUE,Steel
+product_variation,,577019641,126,1099.00,TRUE,0,0,TRUE,"Top Gun Grey"
+product_variation,,577019641,126,1099.00,TRUE,0,0,TRUE,Venom
+product_variation,,709264422,363,2999.00,TRUE,0,0,TRUE,Camo
+product_variation,,709264422,363,2999.00,TRUE,0,0,TRUE,Steel
+product_variation,,709264422,363,2999.00,TRUE,0,0,TRUE,"Top Gun Grey"
+product_variation,,709264422,363,2999.00,TRUE,0,0,TRUE,Venom
+product_variation,,709264693,366,999.00,TRUE,0,0,TRUE,"Andros Green"
+product_variation,,709264693,366,999.00,TRUE,0,0,TRUE,Camo
+product_variation,,709264693,366,999.00,TRUE,0,0,TRUE,Olive
+product_variation,,709264693,366,999.00,TRUE,0,0,TRUE,Steel
+product_variation,,709264693,366,999.00,TRUE,0,0,TRUE,"Top Gun Grey"
+product_variation,,709264693,366,999.00,TRUE,0,0,TRUE,Venom
+product_variation,,709264424,368,1649.00,TRUE,0,0,TRUE,Camo
+product_variation,,709264424,368,1649.00,TRUE,0,0,TRUE,Steel
+product_variation,,709265681,384,1249.00,TRUE,0,0,TRUE,"Andros Green"
+product_variation,,709265681,384,1249.00,TRUE,0,0,TRUE,Olive
+product_variation,,709265681,384,1249.00,TRUE,0,0,TRUE,Steel
+product_variation,,709265681,384,1249.00,TRUE,0,0,TRUE,"Top Gun Grey"
+product_variation,,709264694,371,1349.00,TRUE,0,0,TRUE,Camo
+product_variation,,709264694,371,1349.00,TRUE,0,0,TRUE,Steel
+product_variation,,709264694,371,1349.00,TRUE,0,0,TRUE,"Top Gun Grey"
+product_variation,,709264695,372,1599.00,TRUE,0,0,TRUE,Camo
+product_variation,,709264695,372,1599.00,TRUE,0,0,TRUE,Steel
+product_variation,,709264982,369,1449.99,TRUE,0,0,TRUE,Red/White
+product_variation,,709264982,369,1449.99,TRUE,0,0,TRUE,White/White
+product_variation,,709264982,369,1449.99,TRUE,0,0,TRUE,Yellow/White
+product_variation,,709265676,370,1749.99,TRUE,0,0,TRUE,Red/White
+product_variation,,709264696,376,1649.99,TRUE,0,0,TRUE,Red/White
+product_variation,,709264696,376,1649.99,TRUE,0,0,TRUE,Yellow/White
+product_variation,,709265677,373,1449.99,TRUE,0,0,TRUE,Red/White
+product_variation,,709265677,373,1449.99,TRUE,0,0,TRUE,White/White
+product_variation,,709265677,373,1449.99,TRUE,0,0,TRUE,Yellow/White
+product_variation,,709265678,374,2199.00,TRUE,0,0,TRUE,Yellow/White
+product_variation,,709264983,377,1299.00,TRUE,0,0,TRUE,Lime
+product_variation,,709264983,377,1299.00,TRUE,0,0,TRUE,Mango
+product_variation,,709264983,377,1299.00,TRUE,0,0,TRUE,"Saphire Blue"
+product_variation,,709264983,377,1299.00,TRUE,0,0,TRUE,Teal
+product_variation,,709264983,377,1299.00,TRUE,0,0,TRUE,White
+product_variation,,577015684,145,2099.00,TRUE,0,0,TRUE,Mango
+product_variation,,577015684,145,2099.00,TRUE,0,0,TRUE,"Sapphire Blue"
+product_variation,,577015684,145,2099.00,TRUE,0,0,TRUE,Teal
+product_variation,,577015684,145,2099.00,TRUE,0,0,TRUE,White
+product_variation,,599042962,256,1749.00,TRUE,0,0,TRUE,Mango
+product_variation,,599042962,256,1749.00,TRUE,0,0,TRUE,"Sapphire Blue"
+product_variation,,599042962,256,1749.00,TRUE,0,0,TRUE,Teal
+product_variation,,599042962,256,1749.00,TRUE,0,0,TRUE,White
+product_variation,,599042962,256,1749.00,TRUE,0,0,TRUE,Yellow
+product_variation,,599042962,256,1749.00,TRUE,0,0,TRUE,"Yellow (seat in box)"
+product_variation,,709264698,382,2249.00,TRUE,0,0,TRUE,"Sea Grass/Silver"
+product_variation,,709265683,391,2149.00,TRUE,0,0,TRUE,Yellow
+product_variation,,783026155,575,1699.00,TRUE,0,0,TRUE,Mango
+product_variation,,783026155,575,1699.00,TRUE,0,0,TRUE,"Sapphire Blue"
+product_variation,,783026155,575,1699.00,TRUE,0,0,TRUE,Teal
+product_variation,,783026155,575,1699.00,TRUE,0,0,TRUE,White
+product_variation,,783028384,577,1749.00,TRUE,0,0,TRUE,Mango
+product_variation,,783028384,577,1749.00,TRUE,0,0,TRUE,"Sapphire Blue"
+product_variation,,783028384,577,1749.00,TRUE,0,0,TRUE,Teal
+product_variation,,783028384,577,1749.00,TRUE,0,0,TRUE,White
+product_variation,,577019406,150,2399.00,TRUE,0,0,TRUE,Mango
+product_variation,,577019406,150,2399.00,TRUE,0,0,TRUE,"Sapphire Blue"
+product_variation,,577019406,150,2399.00,TRUE,0,0,TRUE,Teal
+product_variation,,577019406,150,2399.00,TRUE,0,0,TRUE,White
+product_variation,,783028444,578,0.00,TRUE,0,0,TRUE,Mango
+product_variation,,783028444,578,0.00,TRUE,0,0,TRUE,"Sapphire Blue"
+product_variation,,783028444,578,0.00,TRUE,0,0,TRUE,Teal
+product_variation,,783028444,578,0.00,TRUE,0,0,TRUE,White
+product_variation,,783028477,580,2899.00,TRUE,0,0,TRUE,Mango
+product_variation,,783028477,580,2899.00,TRUE,0,0,TRUE,"Saphire Blue"
+product_variation,,783028477,580,2899.00,TRUE,0,0,TRUE,Teal
+product_variation,,783028477,580,2899.00,TRUE,0,0,TRUE,White
+product_variation,,599042961,255,1299.00,TRUE,0,0,TRUE,"Red Pearl/White"
+product_variation,,599042961,255,1299.00,TRUE,0,0,TRUE,"Sapphire Blue/White"
+product_variation,,599042961,255,1299.00,TRUE,0,0,TRUE,White
+product_variation,,599043201,254,1299.00,TRUE,0,0,TRUE,"Red Pearl/White"
+product_variation,,599043201,254,1299.00,TRUE,0,0,TRUE,Teal
+product_variation,,709264428,392,2799.00,TRUE,0,0,TRUE,Teal
+product_variation,,709264428,392,2799.00,TRUE,0,0,TRUE,Yellow
+product_variation,,709265684,396,1299.00,TRUE,0,0,TRUE,Mango
+product_variation,,709265684,396,1299.00,TRUE,0,0,TRUE,"Sapphire Blue"
+product_variation,,709265684,396,1299.00,TRUE,0,0,TRUE,Teal
+product_variation,,709265684,396,1299.00,TRUE,0,0,TRUE,White
+product_variation,,709265684,396,1299.00,TRUE,0,0,TRUE,Yellow/White
+product_variation,,783033527,581,1749.00,TRUE,0,0,TRUE,Mango
+product_variation,,783033527,581,1749.00,TRUE,0,0,TRUE,"Sapphire Blue"
+product_variation,,783033527,581,1749.00,TRUE,0,0,TRUE,Teal
+product_variation,,783033527,581,1749.00,TRUE,0,0,TRUE,White
+product_variation,,599049690,253,1449.00,TRUE,0,0,TRUE,Teal/White
+product_variation,,641416767,309,1479.00,TRUE,0,0,TRUE,Aqua
+product_variation,,641416767,309,1479.00,TRUE,0,0,TRUE,Coral
+product_variation,,641416767,309,1479.00,TRUE,0,0,TRUE,Mango
+product_variation,,641416767,309,1479.00,TRUE,0,0,TRUE,"Mint Green"
+product_variation,,641416767,309,1479.00,TRUE,0,0,TRUE,"Slate Blue"
+product_variation,,641416767,309,1479.00,TRUE,0,0,TRUE,Yellow
+product_variation,,577015687,159,1499.00,TRUE,0,0,TRUE,Coral
+product_variation,,577015687,159,1499.00,TRUE,0,0,TRUE,Green
+product_variation,,577015687,159,1499.00,TRUE,0,0,TRUE,Mango
+product_variation,,577015687,159,1499.00,TRUE,0,0,TRUE,"Mint Green"
+product_variation,,577015687,159,1499.00,TRUE,0,0,TRUE,"Slate Blue"
+product_variation,,577015687,159,1499.00,TRUE,0,0,TRUE,Yellow
+product_variation,,577015182,144,1249.00,TRUE,0,0,TRUE,Aqua
+product_variation,,577015182,144,1249.00,TRUE,0,0,TRUE,Blue
+product_variation,,577015182,144,1249.00,TRUE,0,0,TRUE,Coral
+product_variation,,577015182,144,1249.00,TRUE,0,0,TRUE,Green
+product_variation,,577015182,144,1249.00,TRUE,0,0,TRUE,Mango
+product_variation,,577015182,144,1249.00,TRUE,0,0,TRUE,"Mint Green"
+product_variation,,577015182,144,1249.00,TRUE,0,0,TRUE,"Slate Blue"
+product_variation,,577015183,149,1249.00,TRUE,0,0,TRUE,Aqua
+product_variation,,577015183,149,1249.00,TRUE,0,0,TRUE,Coral
+product_variation,,577015183,149,1249.00,TRUE,0,0,TRUE,Mango
+product_variation,,577015183,149,1249.00,TRUE,0,0,TRUE,"Mint Green"
+product_variation,,577015183,149,1249.00,TRUE,0,0,TRUE,"Slate Blue"
+product_variation,,577012697,146,1249.00,TRUE,0,0,TRUE,Aqua
+product_variation,,577012697,146,1249.00,TRUE,0,0,TRUE,Coral
+product_variation,,577012697,146,1249.00,TRUE,0,0,TRUE,Green
+product_variation,,577012697,146,1249.00,TRUE,0,0,TRUE,Mango
+product_variation,,577012697,146,1249.00,TRUE,0,0,TRUE,"Mint Green"
+product_variation,,577012697,146,1249.00,TRUE,0,0,TRUE,"Slate Blue"
+product_variation,,709264988,403,1299.00,TRUE,0,0,TRUE,Blue
+product_variation,,709264988,403,1299.00,TRUE,0,0,TRUE,Green
+product_variation,,709264988,403,1299.00,TRUE,0,0,TRUE,Mango
+product_variation,,709264988,403,1299.00,TRUE,0,0,TRUE,"Mint Green"
+product_variation,,709264988,403,1299.00,TRUE,0,0,TRUE,"Slate Blue"
+product_variation,,709265687,402,1699.00,TRUE,0,0,TRUE,Blue
+product_variation,,709265687,402,1699.00,TRUE,0,0,TRUE,Green
+product_variation,,709265687,402,1699.00,TRUE,0,0,TRUE,Mango
+product_variation,,709265687,402,1699.00,TRUE,0,0,TRUE,"Slate Blue"
+product_variation,,577014689,160,1646.00,TRUE,0,0,TRUE,Mango
+product_variation,,577014689,160,1646.00,TRUE,0,0,TRUE,"Mint Green"
+product_variation,,577014689,160,1646.00,TRUE,0,0,TRUE,"Slate Blue"
+product_variation,,577014689,160,1646.00,TRUE,0,0,TRUE,"Wasabi Green"
+product_variation,,709264989,405,1199.00,TRUE,0,0,TRUE,Blue
+product_variation,,709264992,408,1599.00,TRUE,0,0,TRUE,Blue
+product_variation,,709264992,408,1599.00,TRUE,0,0,TRUE,Mango
+product_variation,,783239350,584,1549.00,TRUE,0,0,TRUE,Mango
+product_variation,,783239350,584,1549.00,TRUE,0,0,TRUE,"Slate Blue"
+product_variation,,783257251,593,1299.00,TRUE,0,0,TRUE,"Shark Blue"
+product_variation,,783257251,593,1299.00,TRUE,0,0,TRUE,Venom
+product_variation,,783246345,592,1299.00,TRUE,0,0,TRUE,"Shark Blue"
+product_variation,,783246345,592,1299.00,TRUE,0,0,TRUE,Venom
+product_variation,,783240377,587,949.00,TRUE,0,0,TRUE,Sage
+product_variation,,783240377,587,949.00,TRUE,0,0,TRUE,"Shark Blue"
+product_variation,,783240377,587,949.00,TRUE,0,0,TRUE,Sublime
+product_variation,,709264706,410,1853.00,TRUE,0,0,TRUE,Sage
+product_variation,,709264706,410,1853.00,TRUE,0,0,TRUE,Sublime
+product_variation,,709264706,410,1853.00,TRUE,0,0,TRUE,Sunburst
+product_variation,,709264994,419,1049.00,TRUE,0,0,TRUE,Blue
+product_variation,,709264994,419,1049.00,TRUE,0,0,TRUE,Orange
+product_variation,,783257253,594,1299.00,TRUE,0,0,TRUE,Gold
+product_variation,,783257253,594,1299.00,TRUE,0,0,TRUE,"Shark Blue"
+product_variation,,783239389,590,1199.00,TRUE,0,0,TRUE,"Shark Blue"
+product_variation,,783239389,590,1199.00,TRUE,0,0,TRUE,Venom
+product_variation,,783240380,589,1199.00,TRUE,0,0,TRUE,"Shark Blue"
+product_variation,,783240380,589,1199.00,TRUE,0,0,TRUE,Venom
+product_variation,,783246352,595,1199.00,TRUE,0,0,TRUE,"Shark Blue"
+product_variation,,783257261,596,1199.00,TRUE,0,0,TRUE,"Shark Blue"
+product_variation,,783257266,597,1199.00,TRUE,0,0,TRUE,Gold
+product_variation,,783257266,597,1199.00,TRUE,0,0,TRUE,Venom
+product_variation,,709265691,412,999.00,TRUE,0,0,TRUE,Blue
+product_variation,,709265691,412,999.00,TRUE,0,0,TRUE,Orange
+product_variation,,709265691,412,999.00,TRUE,0,0,TRUE,Sage
+product_variation,,709265691,412,999.00,TRUE,0,0,TRUE,"Shark Blue"
+product_variation,,709265691,412,999.00,TRUE,0,0,TRUE,Sublime
+product_variation,,709265691,412,999.00,TRUE,0,0,TRUE,Venom
+product_variation,,709264430,414,999.00,TRUE,0,0,TRUE,Orange
+product_variation,,709264430,414,999.00,TRUE,0,0,TRUE,Sage
+product_variation,,709264430,414,999.00,TRUE,0,0,TRUE,"Shark Blue"
+product_variation,,709264430,414,999.00,TRUE,0,0,TRUE,Sublime
+product_variation,,709264430,414,999.00,TRUE,0,0,TRUE,Venom
+product_variation,,709264707,413,1399.00,TRUE,0,0,TRUE,"Shark Blue"
+product_variation,,709264707,413,1399.00,TRUE,0,0,TRUE,Sublime
+product_variation,,783258251,598,1299.00,TRUE,0,0,TRUE,"Shark Blue"
+product_variation,,783258251,598,1299.00,TRUE,0,0,TRUE,Venom
+product_variation,,783257275,599,1299.00,TRUE,0,0,TRUE,"Shark Blue"
+product_variation,,783257275,599,1299.00,TRUE,0,0,TRUE,Venom
+product_variation,,577012700,165,2737.00,TRUE,0,0,TRUE,Grey
+product_variation,,577012700,165,2737.00,TRUE,0,0,TRUE,"Hidden Oak"
+product_variation,,577012700,165,2737.00,TRUE,0,0,TRUE,Orange
+product_variation,,577012700,165,2737.00,TRUE,0,0,TRUE,"Shark Blue"
+product_variation,,577012700,165,2737.00,TRUE,0,0,TRUE,Venom
+product_variation,,783239425,600,3699.00,TRUE,0,0,TRUE,"Gator Green"
+product_variation,,783239425,600,3699.00,TRUE,0,0,TRUE,"Grey Goose"
+product_variation,,783239425,600,3699.00,TRUE,0,0,TRUE,"Hidden Oak"
+product_variation,,783239425,600,3699.00,TRUE,0,0,TRUE,Wavestrike
+product_variation,,709264993,417,3037.00,TRUE,0,0,TRUE,"Gator Green"
+product_variation,,709264993,417,3037.00,TRUE,0,0,TRUE,"Hidden Oak"
+product_variation,,709264993,417,3037.00,TRUE,0,0,TRUE,Wavestrike
+product_variation,,709264433,418,999.00,TRUE,0,0,TRUE,"Gator Green"
+product_variation,,615139096,263,3299.00,TRUE,0,0,TRUE,"Gator Green"
+product_variation,,615139096,263,3299.00,TRUE,0,0,TRUE,"Grey Goose"
+product_variation,,615139096,263,3299.00,TRUE,0,0,TRUE,"Hidden Oak"
+product_variation,,615139096,263,3299.00,TRUE,0,0,TRUE,Wavestike
+product_variation,,615137867,264,3549.00,TRUE,0,0,TRUE,"Gator Green"
+product_variation,,615137867,264,3549.00,TRUE,0,0,TRUE,"Grey Goose"
+product_variation,,615137867,264,3549.00,TRUE,0,0,TRUE,"Hidden Oak"
+product_variation,,615137867,264,3549.00,TRUE,0,0,TRUE,Wavestike
+product_variation,,709264996,424,1199.00,TRUE,0,0,TRUE,"Grey Goose"
+product_variation,,709264996,424,1199.00,TRUE,0,0,TRUE,"Hidden Oak"
+product_variation,,577013695,174,1599.00,TRUE,0,0,TRUE,"Gulf Coast"
+product_variation,,709264709,427,1099.00,TRUE,0,0,TRUE,"Army Camo"
+product_variation,,709264709,427,1099.00,TRUE,0,0,TRUE,Hazard
+product_variation,,709264709,427,1099.00,TRUE,0,0,TRUE,"Nuclear Green"
+product_variation,,709264709,427,1099.00,TRUE,0,0,TRUE,"Patrol Blue"
+product_variation,,709264709,427,1099.00,TRUE,0,0,TRUE,Thunderstorm
+product_variation,,709264709,427,1099.00,TRUE,0,0,TRUE,Tundra
+product_variation,,638288135,306,1899.99,TRUE,0,0,TRUE,"Army Camo"
+product_variation,,638288135,306,1899.99,TRUE,0,0,TRUE,"Cotton Candy"
+product_variation,,638288135,306,1899.99,TRUE,0,0,TRUE,"Eagle Pride"
+product_variation,,638288135,306,1899.99,TRUE,0,0,TRUE,Hazard
+product_variation,,638288135,306,1899.99,TRUE,0,0,TRUE,"Nuclear Green"
+product_variation,,638288135,306,1899.99,TRUE,0,0,TRUE,Thunderstorm
+product_variation,,638288135,306,1899.99,TRUE,0,0,TRUE,Tundra
+product_variation,,783266069,604,2599.00,TRUE,0,0,TRUE,"Army Camo"
+product_variation,,783266069,604,2599.00,TRUE,0,0,TRUE,"Nuclear Green"
+product_variation,,783266069,604,2599.00,TRUE,0,0,TRUE,Thunderstorm
+product_variation,,783266069,604,2599.00,TRUE,0,0,TRUE,Tundra
+product_variation,,709264436,429,1330.00,TRUE,0,0,TRUE,"Army Camo"
+product_variation,,709264436,429,1330.00,TRUE,0,0,TRUE,Hazard
+product_variation,,709264436,429,1330.00,TRUE,0,0,TRUE,"Nuclear Green"
+product_variation,,709264436,429,1330.00,TRUE,0,0,TRUE,"Shadowgrass MO"
+product_variation,,709264436,429,1330.00,TRUE,0,0,TRUE,Thunderstorm
+product_variation,,709264436,429,1330.00,TRUE,0,0,TRUE,Tundra
+product_variation,,709264437,430,449.99,TRUE,0,0,TRUE,Horizon
+product_variation,,709264437,430,449.99,TRUE,0,0,TRUE,Lava
+product_variation,,709264437,430,449.99,TRUE,0,0,TRUE,Seaglass
+product_variation,,709264437,430,449.99,TRUE,0,0,TRUE,Sunrise
+product_variation,,783272164,605,449.99,TRUE,0,0,TRUE,Horizon
+product_variation,,783272164,605,449.99,TRUE,0,0,TRUE,Lava
+product_variation,,709265696,431,779.99,TRUE,0,0,TRUE,Ahi
+product_variation,,709265696,431,779.99,TRUE,0,0,TRUE,"Lemon Grass Camo"
+product_variation,,709265696,431,779.99,TRUE,0,0,TRUE,Sunrise
+product_variation,,577015689,183,999.99,TRUE,0,0,TRUE,Ahi
+product_variation,,577015689,183,999.99,TRUE,0,0,TRUE,Cinder
+product_variation,,577015689,183,999.99,TRUE,0,0,TRUE,Horizon
+product_variation,,577015689,183,999.99,TRUE,0,0,TRUE,Lava
+product_variation,,577015689,183,999.99,TRUE,0,0,TRUE,"Lemon Camo"
+product_variation,,577015689,183,999.99,TRUE,0,0,TRUE,Seaglass
+product_variation,,577015689,183,999.99,TRUE,0,0,TRUE,Sunrise
+product_variation,,709265699,437,699.99,TRUE,0,0,TRUE,Ahi
+product_variation,,709265699,437,699.99,TRUE,0,0,TRUE,Cinder
+product_variation,,709265699,437,699.99,TRUE,0,0,TRUE,Horizon
+product_variation,,709265699,437,699.99,TRUE,0,0,TRUE,Lava
+product_variation,,709265699,437,699.99,TRUE,0,0,TRUE,"Lemon Camo"
+product_variation,,709265699,437,699.99,TRUE,0,0,TRUE,Seaglass
+product_variation,,709265699,437,699.99,TRUE,0,0,TRUE,Sunrise
+product_variation,,709264998,434,1999.99,TRUE,0,0,TRUE,Ahi
+product_variation,,709264998,434,1999.99,TRUE,0,0,TRUE,Cinder
+product_variation,,709264998,434,1999.99,TRUE,0,0,TRUE,Horizon
+product_variation,,709264998,434,1999.99,TRUE,0,0,TRUE,Lava
+product_variation,,709264998,434,1999.99,TRUE,0,0,TRUE,Sunrise
+product_variation,,709264710,435,899.99,TRUE,0,0,TRUE,Ahi
+product_variation,,709264710,435,899.99,TRUE,0,0,TRUE,Horizon
+product_variation,,709264710,435,899.99,TRUE,0,0,TRUE,Lava
+product_variation,,709264710,435,899.99,TRUE,0,0,TRUE,Seaglass
+product_variation,,709264710,435,899.99,TRUE,0,0,TRUE,Sunrise
+product_variation,,709264999,436,999.99,TRUE,0,0,TRUE,Cinder
+product_variation,,709264999,436,999.99,TRUE,0,0,TRUE,Horizon
+product_variation,,709264999,436,999.99,TRUE,0,0,TRUE,Lava
+product_variation,,709264999,436,999.99,TRUE,0,0,TRUE,Sunrise
+product_variation,,783276085,607,499.99,TRUE,0,0,TRUE,Horizon
+product_variation,,783276085,607,499.99,TRUE,0,0,TRUE,Lava
+product_variation,,709264438,439,799.00,TRUE,0,0,TRUE,Surf
+product_variation,,709264439,440,4499.99,TRUE,0,0,TRUE,Ember
+product_variation,,709264439,440,4499.99,TRUE,0,0,TRUE,Photic
+product_variation,,709264439,440,4499.99,TRUE,0,0,TRUE,"Steel Blue Camo"
+product_variation,,709265700,438,4999.99,TRUE,0,0,TRUE,Ember
+product_variation,,709265700,438,4999.99,TRUE,0,0,TRUE,Photic
+product_variation,,709265700,438,4999.99,TRUE,0,0,TRUE,"Steel Blue Camo"
+product_variation,,709265702,445,999.99,TRUE,0,0,TRUE,Camo
+product_variation,,709265702,445,999.99,TRUE,0,0,TRUE,Green
+product_variation,,709265702,445,999.99,TRUE,0,0,TRUE,Red
+product_variation,,709264440,446,1299.99,TRUE,0,0,TRUE,"Brown Camo (BLEM)"
+product_variation,,709265000,443,1399.99,TRUE,0,0,TRUE,Camo
+product_variation,,709265000,443,1399.99,TRUE,0,0,TRUE,Green
+product_variation,,709265000,443,1399.99,TRUE,0,0,TRUE,Red
+product_variation,,709264712,444,799.99,TRUE,0,0,TRUE,Horizon
+product_variation,,709264712,444,799.99,TRUE,0,0,TRUE,Lava
+product_variation,,709264712,444,799.99,TRUE,0,0,TRUE,Photic
+product_variation,,709264712,444,799.99,TRUE,0,0,TRUE,Sunrise
+product_variation,,709264712,444,799.99,TRUE,0,0,TRUE,"Sunrise (BLEM)"
+product_variation,,709280001,447,649.99,TRUE,0,0,TRUE,Sunrise
+product_variation,,709264714,450,699.99,TRUE,0,0,TRUE,Horizon
+product_variation,,709264714,450,699.99,TRUE,0,0,TRUE,Lava
+product_variation,,709264714,450,699.99,TRUE,0,0,TRUE,Photic
+product_variation,,709264714,450,699.99,TRUE,0,0,TRUE,"Photic (BLEM)"
+product_variation,,709264714,450,699.99,TRUE,0,0,TRUE,Sunrise
+product_variation,,709264441,448,599.99,TRUE,0,0,TRUE,Photic
+product_variation,,709264441,448,599.99,TRUE,0,0,TRUE,Sunrise
+product_variation,,709264442,453,2699.99,TRUE,0,0,TRUE,Horizon
+product_variation,,709264442,453,2699.99,TRUE,0,0,TRUE,Red
+product_variation,,577018163,203,999.99,TRUE,0,0,TRUE,"Black Cherry"
+product_variation,,577018163,203,999.99,TRUE,0,0,TRUE,"Black Cherry (BLEM)"
+product_variation,,577018163,203,999.99,TRUE,0,0,TRUE,Cinder
+product_variation,,577018163,203,999.99,TRUE,0,0,TRUE,Horizon
+product_variation,,577018163,203,999.99,TRUE,0,0,TRUE,Lava
+product_variation,,577018163,203,999.99,TRUE,0,0,TRUE,"Lemon Grass"
+product_variation,,577018163,203,999.99,TRUE,0,0,TRUE,"Sunrise (BLEM)"
+product_variation,,709265703,451,1099.99,TRUE,0,0,TRUE,"First Light"
+product_variation,,709265703,451,1099.99,TRUE,0,0,TRUE,"First Light (BLEM)"
+product_variation,,577017185,195,999.99,TRUE,0,0,TRUE,Red
+product_variation,,577017185,195,999.99,TRUE,0,0,TRUE,Yellow
+product_variation,,577017186,197,1199.99,TRUE,0,0,TRUE,Cinder
+product_variation,,577017186,197,1199.99,TRUE,0,0,TRUE,Horizon
+product_variation,,577017186,197,1199.99,TRUE,0,0,TRUE,Lava
+product_variation,,577017186,197,1199.99,TRUE,0,0,TRUE,"Lemongrass (BLEM)"
+product_variation,,577017186,197,1199.99,TRUE,0,0,TRUE,Sunrise
+product_variation,,577013697,199,1299.99,TRUE,0,0,TRUE,"Black Cherry"
+product_variation,,577013697,199,1299.99,TRUE,0,0,TRUE,"Black Cherry (BLEM)"
+product_variation,,577013697,199,1299.99,TRUE,0,0,TRUE,Cinder
+product_variation,,577013697,199,1299.99,TRUE,0,0,TRUE,Horizon
+product_variation,,577013697,199,1299.99,TRUE,0,0,TRUE,Lava
+product_variation,,577013697,199,1299.99,TRUE,0,0,TRUE,Lemongrass
+product_variation,,577013697,199,1299.99,TRUE,0,0,TRUE,"Lemongrass (BLEM)"
+product_variation,,577013697,199,1299.99,TRUE,0,0,TRUE,Photic
+product_variation,,577013697,199,1299.99,TRUE,0,0,TRUE,Sunrise
+product_variation,,577013697,199,1299.99,TRUE,0,0,TRUE,"Sunrise (BLEM)"
+product_variation,,709264715,456,1399.99,TRUE,0,0,TRUE,"Brown Camo"
+product_variation,,709264715,456,1399.99,TRUE,0,0,TRUE,"First Light"
+product_variation,,709334545,498,1599.99,TRUE,0,0,TRUE,Green
+product_variation,,709334545,498,1599.99,TRUE,0,0,TRUE,Red
+product_variation,,709280005,458,1549.99,TRUE,0,0,TRUE,"Black Cherry"
+product_variation,,709264717,469,899.99,TRUE,0,0,TRUE,Green
+product_variation,,709264717,469,899.99,TRUE,0,0,TRUE,Red
+product_variation,,709280006,459,999.99,TRUE,0,0,TRUE,Ember
+product_variation,,709280006,459,999.99,TRUE,0,0,TRUE,"Ember (BLEM)"
+product_variation,,709280006,459,999.99,TRUE,0,0,TRUE,"Steel Blue Camo"
+product_variation,,709265705,460,3699.99,TRUE,0,0,TRUE,Ember
+product_variation,,709265705,460,3699.99,TRUE,0,0,TRUE,Photic
+product_variation,,709265705,460,3699.99,TRUE,0,0,TRUE,"Steel Blue Camo"
+product_variation,,577013699,207,2699.99,TRUE,0,0,TRUE,Ember
+product_variation,,577013699,207,2699.99,TRUE,0,0,TRUE,"Steel Blue Camo"
+product_variation,,709280007,462,1099.99,TRUE,0,0,TRUE,Ember
+product_variation,,709280007,462,1099.99,TRUE,0,0,TRUE,Photic
+product_variation,,709280007,462,1099.99,TRUE,0,0,TRUE,"Steel Blue Camo"
+product_variation,,709264444,464,2999.99,TRUE,0,0,TRUE,Ember
+product_variation,,709264444,464,2999.99,TRUE,0,0,TRUE,Photic
+product_variation,,709264444,464,2999.99,TRUE,0,0,TRUE,"Steel Blue Camo"
+product_variation,,709264446,467,999.99,TRUE,0,0,TRUE,"Boreal (BLEM)"
+product_variation,,709264446,467,999.99,TRUE,0,0,TRUE,"First Light"
+product_variation,,709264446,467,999.99,TRUE,0,0,TRUE,"First Light (BLEM)"
+product_variation,,727312354,532,2699.99,TRUE,0,0,TRUE,"First Light"
+product_variation,,577015190,209,1299.99,TRUE,0,0,TRUE,"First Light"
+product_variation,,709265710,473,699.99,TRUE,0,0,TRUE,Horizon
+product_variation,,709265710,473,699.99,TRUE,0,0,TRUE,Lava
+product_variation,,709265710,473,699.99,TRUE,0,0,TRUE,Photic
+product_variation,,709265711,475,799.99,TRUE,0,0,TRUE,"First Light"
+product_variation,,709280009,479,799.99,TRUE,0,0,TRUE,Horizon
+product_variation,,709280009,479,799.99,TRUE,0,0,TRUE,Lava
+product_variation,,709280009,479,799.99,TRUE,0,0,TRUE,Photic
+product_variation,,709265709,472,899.99,TRUE,0,0,TRUE,"Brown Camo"
+product_variation,,709265709,472,899.99,TRUE,0,0,TRUE,"First Light"
+product_variation,,709339289,499,899.99,TRUE,0,0,TRUE,Horizon
+product_variation,,709339289,499,899.99,TRUE,0,0,TRUE,Lava
+product_variation,,709339289,499,899.99,TRUE,0,0,TRUE,Photic
+product_variation,,709264718,474,899.00,TRUE,0,0,TRUE,Aqua
+product_variation,,709264718,474,899.00,TRUE,0,0,TRUE,White
+product_variation,,709264718,474,899.00,TRUE,0,0,TRUE,Woody
+product_variation,,577015692,219,2795.00,TRUE,0,0,TRUE,Woody
+product_variation,,709264450,481,999.00,TRUE,0,0,TRUE,White
+product_variation,,709264450,481,999.00,TRUE,0,0,TRUE,Wood
+product_variation,,709265713,480,599.00,TRUE,0,0,TRUE,White/Black/Teal
+product_variation,,709333671,500,1149.99,TRUE,0,0,TRUE,Red/White
+product_variation,,709280010,482,1949.99,TRUE,0,0,TRUE,Red/White
+product_variation,,577013700,213,1049.99,TRUE,0,0,TRUE,Red/White
+product_variation,,577013700,213,1049.99,TRUE,0,0,TRUE,White/White
+product_variation,,577013700,213,1049.99,TRUE,0,0,TRUE,Yellow/White
+product_variation,,577015191,214,1299.00,TRUE,0,0,TRUE,Red/White
+product_variation,,577015191,214,1299.00,TRUE,0,0,TRUE,White/White
+product_variation,,577015191,214,1299.00,TRUE,0,0,TRUE,Yellow/White
+product_variation,,577015191,214,1299.00,TRUE,0,0,TRUE,Yellow/White
